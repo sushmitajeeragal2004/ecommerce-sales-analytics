@@ -1,0 +1,14 @@
+E-COMMERCE SALES ANALYTICS — KEY INSIGHTS
+=============================================
+Total revenue analyzed        : Rs. 93,112,718.56
+Best performing month         : 2024-05 (Rs. 5,275,684.81)
+Top product by revenue        : Cross-platform zero tolerance forecast (Rs. 3,270,799.40)
+Top category by revenue       : Beauty (Rs. 20,044,676.06)
+Repeat customer rate          : 94.99%
+
+Top 5 customers by lifetime spend:
+  - Dillon Jones (East Kimberly): Rs. 536,407.25 across 11 orders
+  - Mary Bass (Crosbyview): Rs. 526,389.84 across 11 orders
+  - Kimberly Mitchell (Drakeburgh): Rs. 502,624.34 across 12 orders
+  - Heather Castro (Dicksonberg): Rs. 492,322.92 across 10 orders
+  - Anna Boone (Davidmouth): Rs. 473,721.47 across 9 orders
